@@ -26,6 +26,19 @@
   },
   "caseStudies": [
     {
+      "title": "R4K Identity Bridge (r4k.sg)",
+      "url": "https://r4k.sg/",
+      "techStack": [
+        "React",
+        "Node.js",
+        "Google Cloud Run",
+        "MongoDB",
+        "Solidity",
+        "OAuth 2.0 / FAPI"
+      ],
+      "description": "Independent technical prototype exploring multi-tenant web architecture, cloud-native APIs, smart-contract workflows, and modern authentication patterns. Built strictly as a personal engineering showcase; unrelated to my employer."
+    },
+    {
       "title": "Machine Learning Regression Engine",
       "url": "https://ml-regression-engine.netlify.app/",
       "techStack": [
