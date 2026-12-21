@@ -38,17 +38,19 @@
       "description": "Personal project: an end-to-end web application for regression modelling on environmental sensor data, with React visualisation and Python modelling using scikit-learn and Pandas."
     }
   ],
-  "whitePapers": [    {
-      "title": "The Algorithmic-DAO Corporation (ADC)",
-      "url": "https://docs.google.com/document/d/1HH1-JGgLqksagSuTAkJ2HC1fjYplS61_n2BSboIAUaA/edit?usp=sharing",
-      "techStack": [
-        "DAO Architecture",
-        "Smart Contracts",
-        "Governance",
-        "Tokenomics"
-      ],
-      "description": "Architectural research examining autonomous corporate governance models using algorithmic DAOs, tokenized decision-making, smart-contract-based governance, and automated compliance execution."
-    }],
+"whitePapers": [
+  {
+    "title": "The Algorithmic-DAO Corporation (ADC)",
+    "url": "https://docs.google.com/document/d/1HH1-JGgLqksagSuTAkJ2HC1fjYplS61_n2BSboIAUaA/edit?usp=sharing",
+    "techStack": [
+      "DAO Architecture",
+      "Smart Contracts",
+      "Governance",
+      "Tokenomics"
+    ],
+    "description": "Personal conceptual paper exploring theoretical corporate governance models using DAOs and smart contracts. Published independently for educational discussion; views are my own."
+  }
+],
   "coreCompetencies": [
     {
       "name": "Application & Infrastructure Operations",
