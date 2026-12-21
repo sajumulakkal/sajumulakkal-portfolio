@@ -2,10 +2,11 @@
   "personalInfo": {
     "name": "Saju Mulakkal Joseph",
     "location": "Singapore",
-    "tagline": "Technology Leader | Financial Services Platforms | Cloud, Data & AI | Automation",
+    "tagline": "Technology Leader | Financial Services Platforms | Cloud, Data & AI | Automation | Web3 & Blockchain",
     "avatar": "/assets/img/profile-img.jpg",
-    "summary": "Technology leader with 24+ years of experience across financial services technology, application and infrastructure operations, cloud transformation, data engineering, automation, and Web3/blockchain engineering. Proven experience supporting mission-critical investment banking, equities, research, and enterprise platforms across global financial hubs, with a strong focus on reliability, operational transformation, technology risk, and continuous improvement. Currently contributing to enterprise technology transformation at UBS. Separately maintains deep technical proficiency in solution architecture, full-stack engineering, AI/data applications, digital identity, and decentralized architectures. " ,
-    "socials": {"linkedin": "https://www.linkedin.com/in/sajumulakkal/",
+    "summary": "Technology leader with 24+ years of experience across financial services technology, application and infrastructure operations, cloud transformation, data engineering, automation, and Web3/blockchain engineering. Proven experience supporting mission-critical investment banking, equities, research, and enterprise platforms across global financial hubs, with a strong focus on reliability, operational transformation, technology risk, and continuous improvement. Currently contributing to enterprise technology transformation at UBS. Separately maintains deep technical proficiency in solution architecture, full-stack engineering, AI/data applications, digital identity, and decentralized architectures.",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/sajumulakkal/",
       "facebook": "",
       "whatsapp": "",
       "email": "sajumulakkal@hotmail.com",
@@ -38,19 +39,19 @@
       "description": "Personal project: an end-to-end web application for regression modelling on environmental sensor data, with React visualisation and Python modelling using scikit-learn and Pandas."
     }
   ],
-"whitePapers": [
-  {
-    "title": "The Algorithmic-DAO Corporation (ADC)",
-    "url": "https://docs.google.com/document/d/1HH1-JGgLqksagSuTAkJ2HC1fjYplS61_n2BSboIAUaA/edit?usp=sharing",
-    "techStack": [
-      "DAO Architecture",
-      "Smart Contracts",
-      "Governance",
-      "Tokenomics"
-    ],
-    "description": "Personal conceptual paper exploring theoretical corporate governance models using DAOs and smart contracts. Published independently for educational discussion; views are my own."
-  }
-],
+  "whitePapers": [
+    {
+      "title": "The Algorithmic-DAO Corporation (ADC)",
+      "url": "https://docs.google.com/document/d/1HH1-JGgLqksagSuTAkJ2HC1fjYplS61_n2BSboIAUaA/edit?usp=sharing",
+      "techStack": [
+        "DAO Architecture",
+        "Smart Contracts",
+        "Governance",
+        "Tokenomics"
+      ],
+      "description": "Personal conceptual paper exploring theoretical corporate governance models using DAOs and smart contracts. Published independently for educational discussion; views are my own."
+    }
+  ],
   "coreCompetencies": [
     {
       "name": "Application & Infrastructure Operations",
@@ -98,7 +99,13 @@
     ],
     "scriptingAndLanguages": [
       {
-        "name": "Python / JavaScript / React / Next.js / Perl / C++",
+        "name": "Python / JavaScript / React / Next.js / Node.js / Perl / C++",
+        "level": "Experienced"
+      }
+    ],
+    "dataAndAi": [
+      {
+        "name": "Pandas / scikit-learn / TensorFlow / Data Pipelines / Observability",
         "level": "Experienced"
       }
     ],
@@ -116,7 +123,7 @@
     ],
     "testingAndDevOps": [
       {
-        "name": "Rational Robot / LoadRunner / JUnit / Selenium / Docker",
+        "name": "Automation Anywhere 360 / Docker / CI/CD / Git / Selenium / JUnit / LoadRunner",
         "level": "Experienced"
       }
     ]
@@ -205,7 +212,8 @@
       "location": "Hyderabad, India",
       "period": "2003 - 2005",
       "highlights": [
-        "Translated business requirements into technical solutions and coordinated application deployment strategies."
+        "Analyzed enterprise functional requirements and designed system specifications for manufacturing and industrial software platforms, bridging business stakeholders and engineering teams.",
+        "Coordinated end-to-end application deployment readiness, integration testing, and production cutover activities to ensure reliable enterprise rollouts."
       ]
     },
     {
@@ -232,7 +240,8 @@
       "location": "Pune, India",
       "period": "1996 - 1999",
       "highlights": [
-        "Translated business requirements into technical solutions and coordinated application deployment strategies."
+        "Gathered client business requirements, produced technical design documentation, and supported full-cycle application development for commercial software products.",
+        "Managed database design updates, user acceptance testing (UAT), and release support during client site implementations."
       ]
     },
     {
@@ -334,10 +343,6 @@
       {
         "title": "FinTech Foundations and Overview - HKUST",
         "url": "https://www.coursera.org/account/accomplishments/verify/N4B2HWSW58J8"
-      },
-      {
-        "title": "COVID-19 Contact Tracing - Johns Hopkins University",
-        "url": "https://www.coursera.org/account/accomplishments/verify/UVPF2HEGKHFJ"
       }
     ],
     "externalBadgeProfiles": {
@@ -398,18 +403,6 @@
         "Vite"
       ],
       "description": "Interactive 3D web experience with a controllable aircraft, island, sky and bird models, responsive scaling and background audio controls."
-    },
-    {
-      "title": "ML Regression Engine",
-      "url": "https://ml-regression-engine.netlify.app/",
-      "techStack": [
-        "React",
-        "Vite",
-        "Python",
-        "scikit-learn",
-        "Machine Learning"
-      ],
-      "description": "Personal project: an end-to-end web application for regression modelling on environmental sensor data, with React visualisation and Python modelling using scikit-learn and Pandas."
     }
   ]
 }
