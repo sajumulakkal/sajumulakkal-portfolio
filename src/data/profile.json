@@ -24,34 +24,34 @@
       "detailedPdf": "https://sajumulakkal.netlify.app/assets/pdf/SajuMulakkalJoseph.pdf"
     }
   },
-  "caseStudies": [
-    {
-      "title": "R4K Identity Bridge (r4k.sg)",
-      "url": "https://r4k.sg/",
-      "techStack": [
-        "React",
-        "Node.js",
-        "Google Cloud Run",
-        "MongoDB",
-        "Solidity",
-        "OAuth 2.0 / FAPI"
-      ],
-      "description": "Independent technical prototype exploring multi-tenant web architecture, cloud-native APIs, smart-contract workflows, and modern authentication patterns. Built strictly as a personal engineering showcase; unrelated to my employer."
-    },
-    {
-      "title": "Machine Learning Regression Engine",
-      "url": "https://ml-regression-engine.netlify.app/",
-      "techStack": [
-        "Python",
-        "scikit-learn",
-        "Pandas",
-        "React",
-        "Vite",
-        "Machine Learning"
-      ],
-      "description": "Personal project: an end-to-end web application for regression modelling on environmental sensor data, with React visualisation and Python modelling using scikit-learn and Pandas."
-    }
-  ],
+ "caseStudies": [
+  {
+    "title": "R4K Identity Bridge (Prototype)",
+    "url": "https://r4k.sg/",
+    "techStack": [
+      "React",
+      "Node.js",
+      "Google Cloud Run",
+      "MongoDB",
+      "Solidity",
+      "OAuth 2.0 / FAPI"
+    ],
+    "description": "Technical prototype exploring verifiable workforce credentials, multi-tenant web architecture, cloud-native APIs, smart-contract workflows and modern authentication patterns. Not a registered or operating business."
+  },
+  {
+    "title": "Machine Learning Regression Engine",
+    "url": "https://ml-regression-engine.netlify.app/",
+    "techStack": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "React",
+      "Vite",
+      "Machine Learning"
+    ],
+    "description": "Personal project: an end-to-end web application for regression modelling on environmental sensor data, with React visualisation and Python modelling using scikit-learn and Pandas."
+  }
+],
   "whitePapers": [
     {
       "title": "The Algorithmic-DAO Corporation (ADC)",
