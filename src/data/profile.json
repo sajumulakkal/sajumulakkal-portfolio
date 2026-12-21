@@ -170,9 +170,9 @@
       "location": "Singapore",
       "period": "Jun 2024 - Present",
       "highlights": [
-        "Led Azure cloud migration workstreams for the HOLT Lens platform with zero business disruption, while developing blockchain and tokenization strategy papers and NFT prototypes for Equity Research distribution.",
-        "Owned Automation Anywhere 360 bot ROB-105345, delivering automated Start-of-Day (SOD) and Weekend Checkout processes supporting Research Authoring and Publishing workflows.",
-        "Engineered automated SMOKE test suites for data-integrity validation and developed predictive observability capabilities for Azure data pipelines using Airflow, Application Gateway, and Hazelcast."
+        "Led Azure cloud migration workstreams for an equity research analytics platform, partnering with architecture, product and engineering teams to minimise business disruption.",
+    "Own an Automation Anywhere 360 bot that automates Start-of-Day and weekend checks for research authoring and publishing workflows.",
+    "Developed automated smoke tests for data integrity and predictive observability for Azure data pipelines, enabling faster incident resolution." 
       ]
     },
     {
@@ -180,11 +180,9 @@
       "organization": "Credit Suisse",
       "location": "Singapore",
       "period": "Mar 2023 - May 2024",
-      "highlights": [
-        "Managed global production support for Client Channel Technologies (CCT) platforms and served as Infrastructure & CI Deputy Owner, supporting high availability and operational stability across regions.",
-        "Served as APAC Duty Manager for Major Incident Management, coordinating rapid triage, stakeholder communication, and resolution of critical client-facing incidents under demanding SLA requirements.",
-        "Strengthened operational risk controls and regulatory readiness across MAS, HKMA, and FINRA requirements for enterprise banking platforms."
-      ]
+      "highlights": [    "Managed global production support for client channel platforms and served as Infrastructure & CI Deputy Owner, supporting availability and operational stability across regions.",
+    "Served as APAC Duty Manager for Major Incident Management, coordinating triage, stakeholder communication and resolution of critical client-facing incidents under demanding SLAs.",
+    "Strengthened operational controls and supported regulatory readiness across MAS, HKMA and FINRA requirements for banking platforms."   ]
     },
     {
       "role": "Application & Cloud Support Manager",
